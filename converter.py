@@ -32,7 +32,7 @@ def main():
             continue
         conv_amount = convert(amount, rate)
         print(f"{amount} {from_cur} = {conv_amount:,.2f} {to_cur}")
-        print(f"Rate: 1 {from_cur} = {rate} {to_cur}")
+        print(f"Exchange rate: 1 {from_cur} = {rate} {to_cur}")
         print()
     print("Bye! 👋")
     
